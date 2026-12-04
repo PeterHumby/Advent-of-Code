@@ -1,5 +1,3 @@
-from functools import cache
-
 file = open(r"2026/Inputs/Day 03 Input.txt", "r")
 
 grid = file.read().split('\n')
