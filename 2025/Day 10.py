@@ -1,7 +1,6 @@
 from functools import reduce
 from itertools import combinations
 from functools import cache
-from z3 import *
 file = open(r"2025/Inputs/Day 10 Input.txt", "r")
 
 machines = [line.split(' ') for line in file.read().split('\n')]
